@@ -1,0 +1,14 @@
+{
+  "name": "collections/blog/posts/bdd9105a9432",
+  "__resolveType": "blog/loaders/Blogpost.ts",
+  "post": {
+    "title": "Untitled post",
+    "excerpt": "",
+    "slug": "untitled-0347a26f",
+    "date": "2026-07-31",
+    "image": "",
+    "authors": [],
+    "categories": [],
+    "sections": []
+  }
+}

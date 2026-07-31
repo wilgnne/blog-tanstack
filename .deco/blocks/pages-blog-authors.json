@@ -14,7 +14,8 @@
         "__resolveType": "blog/loaders/BlogpostList.ts",
         "sortBy": "date_desc",
         "count": 100
-      }
+      },
+      "description": "Esses são nossos autores"
     }
   ],
   "__resolveType": "website/pages/Page.tsx",

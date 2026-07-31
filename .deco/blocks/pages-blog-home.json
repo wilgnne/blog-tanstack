@@ -7,9 +7,18 @@
       "logoAlt": "Blog",
       "showReadingProgress": false,
       "navLinks": [
-        { "label": "Blog", "href": "/" },
-        { "label": "Categorias", "href": "/topics" },
-        { "label": "Autores", "href": "/authors" }
+        {
+          "label": "Blog",
+          "href": "/"
+        },
+        {
+          "label": "Categorias",
+          "href": "/topics"
+        },
+        {
+          "label": "Autores",
+          "href": "/authors"
+        }
       ]
     },
     {
@@ -21,6 +30,13 @@
       },
       "perPage": 10,
       "baseUrl": "/"
+    },
+    {
+      "__resolveType": "site/sections/Blog/blocks/Callout.tsx",
+      "title": "fgfdg",
+      "body": "ola mundo",
+      "content": "e isso aq",
+      "variant": "warning"
     }
   ],
   "__resolveType": "website/pages/Page.tsx",
